@@ -56,11 +56,13 @@ Keep all files inside the library folder. Do not create an extra nested `mimgui/
 ## Install Naa Phone
 
 1. Install the dependencies listed above.
-2. Download the **complete Naa Phone ZIP archive** from [Releases](https://github.com/naa-mods/naa_phone/releases).
+2. Download the **complete Naa Phone ZIP archive attached to release v1.5.0**: [naa_phone v1.5.0](https://github.com/naa-mods/naa_phone/releases/tag/v1.5.0). Choose the ZIP under **Assets**, not GitHub's automatically generated source-code archives. (or click here: [naa_phone.v1.5.0.zip](https://github.com/naa-mods/naa_phone/releases/download/v1.5.0/naa_phone.v1.5.0.zip))
 3. Extract the archive.
 4. Copy **`naa_phone.lua`** and the **`naa_phone`** folder into your game's **`moonloader`** directory.
 5. Start the game and connect to a SA-MP server.
 6. Press **X** or type **`/phone`** to open the phone.
+7. Open the **Updates** app and click **Check for updates**.
+8. Read the changes, click **Install update**, and confirm to install the latest available version. The mod will reload automatically after a successful installation.
 
 > Copy both the script and its resources folder. The standalone `naa_phone.lua` release asset does not contain the font or skin preview images.
 
