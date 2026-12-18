@@ -16,6 +16,8 @@ Download MoonLoader from its official thread:
 **https://www.blast.hk/threads/13305/**
 
 We recommend downloading the installer: **`setup-moonloader.exe`**.
+<img width="1003" height="182" alt="image" src="https://github.com/user-attachments/assets/4b40c4d9-b14e-4f5f-9cf6-c127848034c2" />
+
 
 1. Run `setup-moonloader.exe`.
 2. On the component selection screen, check:
@@ -32,6 +34,9 @@ We recommend downloading the installer: **`setup-moonloader.exe`**.
 Download **`mimgui-v1.7.1.zip`** from the release assets:
 
 **https://github.com/THE-FYP/mimgui/releases**
+
+<img width="1452" height="211" alt="image" src="https://github.com/user-attachments/assets/05275046-a733-47ff-9e84-64d6850c2ea3" />
+
 
 1. Extract `mimgui-v1.7.1.zip`.
 2. Copy the **`mimgui`** folder from the archive into:
