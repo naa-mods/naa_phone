@@ -1,13 +1,17 @@
 {
-  "version": "1.5.2",
-  "sha256": "dac04d7e95163fa8ed614a669c39727e809ad4cdd5ea71b700beb374a68004aa",
+  "version": "1.6.0",
+  "sha256": "77f99dc1e42d50df0b6e105c13e1f5a92400048f63f2fd6c460efeca059afad1",
   "manual_install": false,
   "changelog": {
     "ro": [
-      "Fisierele temporare si backup-urile updaterului sunt pastrate in naa_phone/cache/updates."
+      "Aplicatia Skin-uri redenumita Personaj, cu buton catre lista de skin-uri.",
+      "Adaugat toggle Rezistenta infinita, salvat intre sesiuni.",
+      "Imbunatatita curatarea fisierelor temporare ale updaterului."
     ],
     "en": [
-      "Updater temporary files and backups are stored in naa_phone/cache/updates."
+      "Renamed Skins to Character, with a button opening the skin browser.",
+      "Added a persistent Infinite Stamina toggle.",
+      "Improved updater temporary-file cleanup."
     ]
   }
 }
