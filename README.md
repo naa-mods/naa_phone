@@ -1,1 +1,79 @@
-# naa_phone
+# Naa Phone - Requirements & Installation
+
+## Dependencies
+
+- **GTA San Andreas for PC** (version **1.0 US, 32-bit recommended**)
+- **SA-MP**
+- **MoonLoader 0.26 or a compatible newer version**
+- **ASI Loader**
+- **SAMP.Lua** (`samp.events`)
+- **mimgui**
+
+### 1. Install MoonLoader
+
+Download MoonLoader from its official thread:
+
+**https://www.blast.hk/threads/13305/**
+
+We recommend downloading the installer: **`setup-moonloader.exe`**.
+
+1. Run `setup-moonloader.exe`.
+2. On the component selection screen, check:
+   - **ASI Loader**
+   - **Useful Scripts**
+   - **Modules**
+3. Continue to the installation location screen and select your **GTA San Andreas folder**.
+4. Complete the installation.
+
+**SAMP.Lua is included with the Modules component**, so a separate SAMP.Lua installation is not needed with this setup.
+
+### 2. Install mimgui
+
+Download **`mimgui-v1.7.1.zip`** from the release assets:
+
+**https://github.com/THE-FYP/mimgui/releases**
+
+1. Extract `mimgui-v1.7.1.zip`.
+2. Copy the **`mimgui`** folder from the archive into:
+
+```text
+GTA San Andreas/moonloader/lib/
+```
+
+The resulting path must be:
+
+```text
+GTA San Andreas/moonloader/lib/mimgui/
+```
+
+Keep all files inside the library folder. Do not create an extra nested `mimgui/mimgui` directory, and do not download the automatically generated source-code archives instead of the release asset.
+
+## Install Naa Phone
+
+1. Install the dependencies listed above.
+2. Download the **complete Naa Phone ZIP archive** from [Releases](https://github.com/naa-mods/naa_phone/releases).
+3. Extract the archive.
+4. Copy **`naa_phone.lua`** and the **`naa_phone`** folder into your game's **`moonloader`** directory.
+5. Start the game and connect to a SA-MP server.
+6. Press **X** or type **`/phone`** to open the phone.
+
+> Copy both the script and its resources folder. The standalone `naa_phone.lua` release asset does not contain the font or skin preview images.
+
+The settings file is created automatically at:
+
+```text
+moonloader/config/naa_phone/settings.ini
+```
+
+The updater's cache folder is created automatically when needed at:
+
+```text
+moonloader/naa_phone/cache/updates/
+```
+
+### Updating an existing installation manually
+
+1. Close the game.
+2. Replace `naa_phone.lua` and the resources supplied in the new release.
+3. Keep your existing `moonloader/config/naa_phone/settings.ini` to preserve your preferences.
+4. Do not leave multiple active `.lua` copies of Naa Phone in the MoonLoader directory.
