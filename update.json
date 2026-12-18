@@ -1,15 +1,13 @@
 {
-  "version": "1.5.1",
-  "sha256": "4427af0bc00de2119ea84c36075636a0c2b641f856083348d2c28ee25d2d8096",
+  "version": "1.5.2",
+  "sha256": "dac04d7e95163fa8ed614a669c39727e809ad4cdd5ea71b700beb374a68004aa",
   "manual_install": false,
   "changelog": {
     "ro": [
-      "Butonul de verificare ramane vizibil in timpul verificarii actualizarilor.",
-      "Textul de verificare apare pe buton, cu puncte animate."
+      "Fisierele temporare si backup-urile updaterului sunt pastrate in naa_phone/cache/updates.",
     ],
     "en": [
-      "The check button remains visible while checking for updates.",
-      "Checking text appears on the button with animated dots."
+      "Updater temporary files and backups are stored in naa_phone/cache/updates.",
     ]
   }
 }
