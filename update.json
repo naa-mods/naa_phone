@@ -4,10 +4,10 @@
   "manual_install": false,
   "changelog": {
     "ro": [
-      "Fisierele temporare si backup-urile updaterului sunt pastrate in naa_phone/cache/updates.",
+      "Fisierele temporare si backup-urile updaterului sunt pastrate in naa_phone/cache/updates."
     ],
     "en": [
-      "Updater temporary files and backups are stored in naa_phone/cache/updates.",
+      "Updater temporary files and backups are stored in naa_phone/cache/updates."
     ]
   }
 }
