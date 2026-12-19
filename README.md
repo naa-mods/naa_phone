@@ -1,8 +1,10 @@
 # Naa Phone
 
+**[English](#english)** | **[Romana](#romana)**
+
 ## English
 
-<details>
+<details open>
 <summary><strong>Requirements & Installation</strong></summary>
 
 ### Contents
@@ -123,7 +125,7 @@ Keep your existing configuration, and do not leave multiple active `.lua` copies
 
 ## Romana
 
-<details>
+<details open>
 <summary><strong>Cerinte si instructiuni de instalare</strong></summary>
 
 ### Cuprins
