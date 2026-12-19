@@ -1,12 +1,19 @@
 # Naa Phone
 
-**[English](#english)** | **[Romana](#romana)**
-
-<a id="english"></a>
 ## English
 
 <details>
 <summary><strong>Requirements & Installation</strong></summary>
+
+### Contents
+
+- [Dependencies](#dependencies)
+  - [Install MoonLoader](#1-install-moonloader)
+  - [Install mimgui](#2-install-mimgui)
+- [First installation](#first-installation)
+- [Automatically created files](#automatically-created-files)
+- [Upgrade an older version without the updater](#upgrading-an-older-installation-without-the-in-game-updater)
+- [Update using the in-game updater](#updating-an-installation-that-already-has-the-updater)
 
 ## Dependencies
 
@@ -114,11 +121,20 @@ Keep your existing configuration, and do not leave multiple active `.lua` copies
 
 </details>
 
-<a id="romana"></a>
 ## Romana
 
 <details>
 <summary><strong>Cerinte si instructiuni de instalare</strong></summary>
+
+### Cuprins
+
+- [Dependente](#dependente)
+  - [Instalarea MoonLoader](#instalarea-moonloader)
+  - [Instalarea mimgui](#instalarea-mimgui)
+- [Prima instalare](#prima-instalare)
+- [Fisiere create automat](#fisiere-create-automat)
+- [Actualizarea unei instalari vechi fara updater](#actualizarea-unei-instalari-vechi-fara-updater-in-joc)
+- [Actualizarea din joc](#actualizarea-unei-instalari-care-are-deja-updater)
 
 ### Dependente
 
