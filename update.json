@@ -1,17 +1,19 @@
 {
-  "version": "1.6.0",
-  "sha256": "77f99dc1e42d50df0b6e105c13e1f5a92400048f63f2fd6c460efeca059afad1",
+  "version": "1.7.0",
+  "sha256": "7ff66ce9ba6b9e329d516c2b0934f640a930a9e0bd0f4bd62873884c46aa8ba2",
   "manual_install": false,
   "changelog": {
     "ro": [
-      "Aplicatia Skin-uri redenumita Personaj, cu buton catre lista de skin-uri.",
-      "Adaugat toggle Rezistenta infinita, salvat intre sesiuni.",
-      "Imbunatatita curatarea fisierelor temporare ale updaterului."
+      "Aplicatia Masina inlocuita cu Garaj, cu cinci categorii si setari separate.",
+      "Lista vehiculelor cu inmatriculari, paginare si actiuni prin meniurile serverului.",
+      "Iconite de 18px in liste si iconite noi pentru Garaj.",
+      "Notificare pe aplicatia Actualizari cand exista o versiune noua."
     ],
     "en": [
-      "Renamed Skins to Character, with a button opening the skin browser.",
-      "Added a persistent Infinite Stamina toggle.",
-      "Improved updater temporary-file cleanup."
+      "Replaced Car with Garage, featuring five categories and separate settings.",
+      "Vehicle names, plates, pagination and actions through server garage menus.",
+      "18px list icons and new Garage icons.",
+      "Updates badge when a newer version is detected."
     ]
   }
 }
